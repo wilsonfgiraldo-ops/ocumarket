@@ -75,3 +75,25 @@ Layout UX: navegación como barra lateral izquierda (240px) + contenido a la der
 - Sitio visible al público (modo "En construcción" apagado).
 - Regla anti-caché de desarrollo activa en `.htaccess` (revertir al lanzar para recuperar CDN).
 - Productos con imágenes placeholder y precios de prueba (pendiente cargar reales).
+
+
+## Actualizaciones recientes (pagos y facturacion)
+
+### Pasarela de pago Wompi
+- Plugin oficial 'Wompi Portal de Pagos' v3.2.0 instalado.
+- URL de eventos: https://ocumarket.com.co/?wc-api=wc_wompi
+- Requiere llaves de comercio (se ingresan en la config del plugin, no en codigo).
+
+### Facturacion electronica (datos base DIAN)
+- IVA activado: 19% (general), 5% (reducida), 0% (exento/excluido).
+- Precios sin IVA; IVA se suma en checkout; basado en direccion de facturacion.
+- Emisor: OCUSERVIS S.A.S., NIT 805.017.950-7, responsable de IVA, Cali.
+- Plugin ocu-checkout-b2b: campos fiscales DIAN (tipo persona, tipo documento, NIT, DV, razon social, responsabilidad fiscal).
+- La emision oficial ante DIAN (CUFE, numeracion, firma) requiere proveedor tecnologico (Siigo/Alegra/etc.).
+
+### Paginas legales (opcion ocu_legal_pages)
+- Tratamiento de datos (121), Politica de compras (122), Terminos (123), Politica de privacidad (124).
+- Footer ampliado a 4 columnas (Marca, Navegacion, Contacto, Legal).
+
+### Plugins personalizados (actualizado)
+- ocu-checkout-b2b: campos fiscales B2B/DIAN en el checkout.

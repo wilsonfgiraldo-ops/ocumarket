@@ -19,9 +19,12 @@ html,body{overflow-x:hidden}
 .woocommerce ul.products li.product img{aspect-ratio:4/3;object-fit:cover;width:100%}
 /* #1 Tabla de pedidos responsive dentro de la tarjeta */
 .woocommerce-account .woocommerce{max-width:100%;overflow-x:auto}
-.woocommerce-account table.woocommerce-orders-table,.woocommerce table.shop_table{width:100%;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;border-collapse:collapse}
-.woocommerce-account table.woocommerce-orders-table thead{display:none}
-@media(max-width:600px){.woocommerce-account table.woocommerce-orders-table tr{display:block;margin-bottom:14px;border:1px solid #E3E5DA;border-radius:10px;padding:8px}.woocommerce-account table.woocommerce-orders-table td{display:flex;justify-content:space-between;gap:12px;border:0;padding:6px 8px;text-align:right}.woocommerce-account table.woocommerce-orders-table td::before{content:attr(data-title);font-weight:600;color:#3C3C3B;text-align:left}}
+.woocommerce-account table.woocommerce-orders-table,.woocommerce table.shop_table{width:100%;border-collapse:collapse}
+.woocommerce-account table.woocommerce-orders-table thead{display:table-header-group}
+.woocommerce-account table.woocommerce-orders-table thead th{font-family:Poppins,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#74841E;text-align:left;padding:12px 14px;border-bottom:2px solid #90A427;background:#F4F5F0}
+.woocommerce-account table.woocommerce-orders-table tbody td{padding:14px;border-bottom:1px solid #E3E5DA;font-family:Poppins,sans-serif;font-size:14px;color:#3C3C3B;vertical-align:middle}
+.woocommerce-account table.woocommerce-orders-table{border:1px solid #E3E5DA;border-radius:12px;overflow:hidden}
+@media(max-width:600px){.woocommerce-account table.woocommerce-orders-table thead{display:none}.woocommerce-account table.woocommerce-orders-table tr{display:block;margin-bottom:14px;border:1px solid #E3E5DA;border-radius:10px;padding:8px}.woocommerce-account table.woocommerce-orders-table td{display:flex;justify-content:space-between;gap:12px;border:0;padding:6px 8px;text-align:right}.woocommerce-account table.woocommerce-orders-table td::before{content:attr(data-title);font-weight:600;color:#3C3C3B;text-align:left}}
 /* #7 Ocultar textos de registro cuando el usuario esta logueado */
 body.logged-in .ocu-guest-only{display:none !important}
 /* ===== Mi cuenta: layout UX limpio ===== */
