@@ -1,0 +1,40 @@
+# WordPress core y terceros (no versionar)
+wp-admin/
+wp-includes/
+wp-config.php
+wp-content/plugins/woocommerce/
+wp-content/plugins/elementor/
+wp-content/plugins/xpro-*/
+wp-content/plugins/b2bking-*/
+wp-content/plugins/wpforms-*/
+wp-content/plugins/hostinger*/
+wp-content/plugins/novamira/
+wp-content/plugins/vibe-ai/
+wp-content/themes/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Sensibles — NUNCA subir
+*.env
+.env
+*credentials*
+*secret*
+*token*
+*.key
+*.pem
+auth.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+node_modules/
+vendor/
+
+# Backups locales
+*.sql
+*.zip
+*.tar.gz
+*.bak
