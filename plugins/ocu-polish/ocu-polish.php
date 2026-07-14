@@ -246,3 +246,50 @@ add_action('wp_head', function(){
 }
 </style>
 <?php });
+
+
+
+
+
+
+
+
+/* Forzar menu horizontal en escritorio (>=768px) */
+add_action('wp_head', function(){ ?>
+<style id="ocu-menu-horizontal-fix">
+@media (min-width:768px){
+  /* La barra de navegacion se muestra horizontal */
+  .xpro-theme-builder-header .xpro-elementor-horizontal-navbar-wrapper{
+    display:flex !important;
+    position:static !important;
+    transform:none !important;
+    width:auto !important;
+    height:auto !important;
+    background:transparent !important;
+    box-shadow:none !important;
+  }
+  .xpro-theme-builder-header .xpro-elementor-horizontal-navbar{
+    display:flex !important;
+    position:static !important;
+  }
+  /* La lista de items en fila horizontal */
+  .xpro-theme-builder-header ul.xpro-elementor-horizontal-navbar-nav{
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    gap:6px;
+    flex-wrap:nowrap;
+  }
+  .xpro-theme-builder-header ul.xpro-elementor-horizontal-navbar-nav > li{
+    display:inline-flex !important;
+    width:auto !important;
+    border:0 !important;
+  }
+  /* Ocultar el boton hamburguesa y el boton cerrar en escritorio */
+  .xpro-theme-builder-header .xpro-elementor-horizontal-menu-toggle,
+  .xpro-theme-builder-header .xpro-elementor-horizontal-menu-close{
+    display:none !important;
+  }
+}
+</style>
+<?php }, 102);
